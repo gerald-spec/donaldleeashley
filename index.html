@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Donald Lee Ashley | Wedding Officiant in Westlake, Ohio</title>
+  <meta name="description" content="Book Donald Lee Ashley — a professional, faith-forward wedding officiant serving Westlake, Ohio and surrounding areas (50-mile travel range). Transparent pricing. Easy booking." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --navy:#0B1F3A;
+      --teal:#0F766E;
+      --gold:#C8A24A;
+      --sand:#F5F1E8;
+      --char:#111827;
+      --muted:#6B7280;
+      --card:#FFFFFF;
+      --ring: rgba(15,118,110,.25);
+      --shadow: 0 18px 45px rgba(17,24,39,.12);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--char);background:var(--sand)}
+    a{color:inherit}
+    img{max-width:100%;display:block}
+
+    /* Layout */
+    .container{width:min(1120px,92vw);margin:0 auto}
+    .pill{display:inline-flex;gap:.5rem;align-items:center;padding:.4rem .75rem;border-radius:999px;background:rgba(200,162,74,.14);border:1px solid rgba(200,162,74,.35);color:var(--navy);font-weight:600;font-size:.9rem}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+      padding:.95rem 1.1rem;border-radius:999px;border:1px solid transparent;
+      font-weight:700;text-decoration:none;cursor:pointer;transition:.18s ease;
+      box-shadow: 0 10px 25px rgba(11,31,58,.10);
+      white-space:nowrap;
+    }
+    .btn.primary{background:var(--teal);color:#fff}
+    .btn.primary:hover{filter:brightness(.95);transform:translateY(-1px)}
+    .btn.secondary{background:transparent;border-color:rgba(200,162,74,.65);color:var(--navy)}
+    .btn.secondary:hover{background:rgba(200,162,74,.12)}
+    .btn.ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);color:#fff;box-shadow:none}
+    .btn.ghost:hover{background:rgba(255,255,255,.18)}
+
+    /* Top bar */
+    .topbar{
+      position:sticky;top:0;z-index:50;
+      background:rgba(245,241,232,.82);
+      backdrop-filter: blur(10px);
+      border-bottom:1px solid rgba(17,24,39,.06);
+    }
+    .topbar-inner{display:flex;align-items:center;justify-content:space-between;padding:.85rem 0;gap:1rem}
+    .brand{display:flex;flex-direction:column;line-height:1.05}
+    .brand strong{font-family:"Playfair Display",serif;font-size:1.1rem;color:var(--navy)}
+    .brand span{font-size:.9rem;color:var(--muted)}
+    .top-actions{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+
+    /* Hero */
+    .hero{
+      position:relative;
+      min-height: 72vh;
+      display:flex;align-items:center;
+      background:
+        linear-gradient(90deg, rgba(11,31,58,.92), rgba(11,31,58,.55) 55%, rgba(11,31,58,.18)),
+        url("assets/hero.png");
+      background-size:cover;
+      background-position:center;
+      color:#fff;
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+    .hero-grid{display:grid;grid-template-columns: 1.1fr .9fr;gap:2.2rem;align-items:center;padding:4.2rem 0}
+    .hero h1{font-family:"Playfair Display",serif;font-size:clamp(2.1rem,4vw,3.3rem);line-height:1.05;margin:.9rem 0 1rem}
+    .hero p{color:rgba(255,255,255,.86);font-size:1.07rem;line-height:1.6;margin:0 0 1.25rem;max-width: 52ch}
+    .hero-bullets{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:1.25rem 0 1.55rem;padding:0;list-style:none}
+    .hero-bullets li{
+      background:rgba(255,255,255,.10);
+      border:1px solid rgba(255,255,255,.16);
+      border-radius:14px;
+      padding:.75rem .8rem;
+      font-weight:600;
+      color:rgba(255,255,255,.92);
+    }
+    .hero-ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:.25rem}
+    .trustline{margin-top:1.15rem;color:rgba(255,255,255,.82);font-size:.95rem}
+    .trustline strong{color:#fff}
+
+    /* Booking card */
+    .card{
+      background:rgba(255,255,255,.92);
+      color:var(--char);
+      border:1px solid rgba(17,24,39,.08);
+      box-shadow: var(--shadow);
+      border-radius: var(--radius);
+      overflow:hidden;
+    }
+    .card-head{padding:1.15rem 1.15rem .9rem;border-bottom:1px solid rgba(17,24,39,.06)}
+    .card-head h3{margin:0;font-size:1.1rem}
+    .card-head p{margin:.35rem 0 0;color:var(--muted);font-size:.95rem;line-height:1.35}
+    .card-body{padding:1.05rem 1.15rem 1.15rem}
+    .meta{
+      display:grid;grid-template-columns:1fr 1fr;gap:.65rem;margin:0 0 1rem;
+    }
+    .meta .item{
+      background:#fff;border:1px solid rgba(17,24,39,.08);
+      border-radius:14px;padding:.7rem .75rem;
+    }
+    .meta .k{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+    .meta .v{font-weight:800;margin-top:.15rem;color:var(--navy)}
+    .form{display:grid;gap:.7rem}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+    label{font-size:.9rem;font-weight:650;color:var(--navy)}
+    input,select,textarea{
+      width:100%;padding:.82rem .85rem;border-radius:14px;border:1px solid rgba(17,24,39,.14);
+      background:#fff;font:inherit;outline:none;
+    }
+    input:focus,select:focus,textarea:focus{border-color:var(--teal);box-shadow:0 0 0 4px var(--ring)}
+    textarea{min-height:110px;resize:vertical}
+    .mini{font-size:.88rem;color:var(--muted);line-height:1.4}
+    .divider{height:1px;background:rgba(17,24,39,.08);margin:1rem 0}
+    .callout{
+      display:flex;gap:.75rem;align-items:flex-start;
+      padding:.85rem .9rem;border-radius:14px;
+      background:rgba(15,118,110,.07);
+      border:1px solid rgba(15,118,110,.18);
+      color:var(--char);
+    }
+    .callout b{color:var(--navy)}
+    .badge{
+      display:inline-flex;align-items:center;justify-content:center;
+      width:34px;height:34px;border-radius:12px;background:rgba(15,118,110,.15);color:var(--teal);font-weight:900
+    }
+
+    /* Sections */
+    section{padding:3.2rem 0}
+    .section-title{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.35rem}
+    .section-title h2{margin:0;font-family:"Playfair Display",serif;font-size:clamp(1.65rem,2.6vw,2.15rem);color:var(--navy)}
+    .section-title p{margin:.35rem 0 0;color:var(--muted);max-width:70ch}
+
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+    .tile{
+      background:var(--card);
+      border:1px solid rgba(17,24,39,.08);
+      border-radius: var(--radius);
+      padding:1.15rem;
+      box-shadow: 0 10px 25px rgba(17,24,39,.06);
+    }
+    .tile h3{margin:.2rem 0 .45rem;color:var(--navy)}
+    .tile p{margin:0;color:var(--muted);line-height:1.55}
+    .icon{
+      width:42px;height:42px;border-radius:14px;
+      display:grid;place-items:center;
+      background:rgba(200,162,74,.16);
+      border:1px solid rgba(200,162,74,.3);
+      color:var(--navy);font-weight:900;
+      margin-bottom:.7rem;
+    }
+
+    /* About */
+    .about{display:grid;grid-template-columns: .85fr 1.15fr;gap:1.4rem;align-items:center}
+    .portrait{
+      border-radius: 24px;
+      overflow:hidden;
+      border:1px solid rgba(17,24,39,.10);
+      box-shadow: var(--shadow);
+      background:#fff;
+    }
+    .portrait img{width:100%;height:auto}
+    .about-copy .quote{
+      margin:.9rem 0 0;
+      padding:1rem 1rem;
+      border-left:4px solid rgba(200,162,74,.9);
+      background:rgba(200,162,74,.10);
+      border-radius:14px;
+      color:var(--navy);
+      line-height:1.55;
+    }
+
+    /* Testimonials */
+    .testimonials{
+      background:
+        linear-gradient(180deg, rgba(245,241,232,1), rgba(245,241,232,.92)),
+        url("assets/reviews-bg.png");
+      background-size:cover;
+      background-position:center;
+      border-top:1px solid rgba(17,24,39,.06);
+      border-bottom:1px solid rgba(17,24,39,.06);
+    }
+    .stars{color:var(--gold);letter-spacing:2px;font-size:1.05rem}
+    .t-quote{font-size:1.02rem;line-height:1.6;color:var(--char);margin:.55rem 0 0}
+    .t-name{margin:.85rem 0 0;color:var(--muted);font-weight:700}
+
+    /* FAQ */
+    details{
+      background:var(--card);
+      border:1px solid rgba(17,24,39,.10);
+      border-radius:16px;
+      padding: .85rem 1rem;
+    }
+    summary{cursor:pointer;font-weight:800;color:var(--navy)}
+    details p{margin:.65rem 0 0;color:var(--muted);line-height:1.6}
+
+    /* Footer */
+    footer{padding:2.2rem 0 6.2rem;color:var(--muted)}
+    .footer-card{
+      background:rgba(11,31,58,.94);
+      color:#fff;border-radius:24px;padding:1.25rem 1.25rem;
+      display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+      box-shadow: var(--shadow);
+    }
+    .footer-card strong{font-family:"Playfair Display",serif;font-size:1.2rem}
+    .footer-card span{color:rgba(255,255,255,.85)}
+    .fineprint{margin-top:1rem;font-size:.9rem;line-height:1.45}
+
+    /* Mobile sticky CTA */
+    .sticky{
+      position:fixed;left:0;right:0;bottom:0;z-index:60;
+      padding:.75rem;
+      background: rgba(245,241,232,.88);
+      backdrop-filter: blur(10px);
+      border-top:1px solid rgba(17,24,39,.08);
+      display:none;
+    }
+    .sticky-inner{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+    .sticky .btn{padding:.95rem .9rem}
+
+    /* Responsive */
+    @media (max-width: 920px){
+      .hero-grid{grid-template-columns:1fr;gap:1.2rem;padding:3.2rem 0}
+      .hero-bullets{grid-template-columns:1fr 1fr}
+      .about{grid-template-columns:1fr;gap:1rem}
+      .grid-3{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+      .row{grid-template-columns:1fr}
+      .sticky{display:block}
+      .top-actions .btn.secondary{display:none}
+    }
+    @media (max-width: 420px){
+      .hero-bullets{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand" aria-label="Brand">
+        <strong>Donald Lee Ashley</strong>
+        <span>Wedding Officiant • Westlake, Ohio</span>
+      </div>
+      <div class="top-actions">
+        <a class="btn secondary" href="#pricing">See Pricing</a>
+        <a class="btn primary" href="#contact">Contact Me</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <header class="hero" role="banner">
+    <div class="container hero-grid">
+      <div>
+        <span class="pill">Serving Westlake, Ohio • 50-mile travel range</span>
+        <h1>A calm, professional ceremony—so you can enjoy your wedding day.</h1>
+        <p>
+          I’m Donald Lee Ashley, an ordained Christian minister serving Ohio.
+          I’ll help you plan a ceremony that feels sincere, organized, and meaningful—without stress.
+        </p>
+
+        <ul class="hero-bullets" aria-label="Key benefits">
+          <li>Transparent fee: <strong>$180</strong></li>
+          <li>Payments: Cash, Check, PayPal</li>
+          <li>Quick, clear planning</li>
+          <li>Reliable & on-time</li>
+        </ul>
+
+        <!-- Two CTAs above the fold -->
+        <div class="hero-ctas">
+          <a class="btn primary" href="#contact">Contact Me</a>
+          <a class="btn ghost" href="https://YOUR-BOOKING-LINK-HERE.com" target="_blank" rel="noopener">Check Availability</a>
+        </div>
+
+        <div class="trustline">
+          <strong>Experience:</strong> 2 years, 11 months •
+          <strong>Location:</strong> Westlake, OH •
+          <strong>Call:</strong> <a href="tel:+12162379548" style="color:#fff">+1 (216) 237-9548</a>
+        </div>
+      </div>
+
+      <!-- Booking Card -->
+      <aside class="card" aria-label="Booking card">
+        <div class="card-head">
+          <h3>Request a booking</h3>
+          <p>Send a quick note and I’ll respond with next steps. (No obligation.)</p>
+        </div>
+        <div class="card-body">
+          <div class="meta" aria-label="At-a-glance details">
+            <div class="item"><div class="k">Service fee</div><div class="v">$180</div></div>
+            <div class="item"><div class="k">Travel range</div><div class="v">50 miles</div></div>
+            <div class="item"><div class="k">Payments</div><div class="v">Cash • Check • PayPal</div></div>
+            <div class="item"><div class="k">Service area</div><div class="v">Ohio</div></div>
+          </div>
+
+          <form class="form" id="leadForm">
+            <div class="row">
+              <div>
+                <label for="name">Your name</label>
+                <input id="name" name="name" autocomplete="name" placeholder="Alex & Taylor" required />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+
+            <div class="row">
+              <div>
+                <label for="date">Event date</label>
+                <input id="date" name="date" type="date" />
+              </div>
+              <div>
+                <label for="type">Service type</label>
+                <select id="type" name="type">
+                  <option>Marriage ceremony</option>
+                  <option>Vow renewal</option>
+                  <option>Baptism</option>
+                  <option>House blessing</option>
+                  <option>Other (describe below)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="message">Details (location, timing, any requests)</label>
+              <textarea id="message" name="message" placeholder="Venue/city, time, and anything you'd like included…"></textarea>
+            </div>
+
+            <button class="btn primary" type="submit">Send Request</button>
+
+            <p class="mini">
+              Prefer a direct booking link? Use:
+              <a href="https://YOUR-BOOKING-LINK-HERE.com" target="_blank" rel="noopener">https://YOUR-BOOKING-LINK-HERE.com</a>
+            </p>
+
+            <div class="divider"></div>
+
+            <div class="callout">
+              <div class="badge">✓</div>
+              <div>
+                <b>Fast planning, peaceful delivery.</b><br/>
+                I’ll help you feel confident about what’s happening and when—so your day stays focused on what matters.
+              </div>
+            </div>
+          </form>
+
+          <p class="mini" style="margin:.85rem 0 0">
+            This form opens an email to <code>YOUR_EMAIL_HERE@example.com</code> (replace with your real inbox).
+          </p>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Services</h2>
+          <p>Simple options, clearly explained. If you’re not sure what you need, start with a message and I’ll guide you.</p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="tile">
+          <div class="icon">1</div>
+          <h3>Marriage Ceremony</h3>
+          <p>A well-paced ceremony with a warm, respectful tone—organized so everyone feels at ease.</p>
+        </div>
+        <div class="tile">
+          <div class="icon">2</div>
+          <h3>Renewal of Vows</h3>
+          <p>Celebrate your story with a meaningful vow renewal—intimate, heartfelt, and stress-free.</p>
+        </div>
+        <div class="tile">
+          <div class="icon">3</div>
+          <h3>Baptisms & Blessings</h3>
+          <p>Baptisms and house blessings delivered with care and reverence, serving families across Ohio.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:1rem" class="tile">
+        <div class="grid-2" style="align-items:center">
+          <div>
+            <h3 style="margin:.1rem 0 .35rem;color:var(--navy)">Travel & logistics</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.6">
+              Serving <b>Westlake, Ohio</b> and surrounding areas within <b>50 miles</b>. Clear communication on timing,
+              arrival, and what to expect.
+            </p>
+            <div style="margin-top:.9rem;display:flex;gap:.7rem;flex-wrap:wrap">
+              <a class="btn primary" href="#contact">Contact Me</a>
+              <a class="btn secondary" href="tel:+12162379548">Call Now</a>
+            </div>
+          </div>
+          <div>
+            <div class="portrait" style="border-radius:22px">
+              <img src="assets/services.png" alt="Wedding details image placeholder">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>About Donald</h2>
+          <p>Professional, faith-forward, and committed to serving you with clarity and respect.</p>
+        </div>
+      </div>
+
+      <div class="about">
+        <div class="portrait">
+          <img src="assets/about.png" alt="Donald Lee Ashley portrait placeholder">
+        </div>
+        <div class="about-copy">
+          <div class="tile" style="box-shadow:none">
+            <h3 style="margin:.2rem 0 .4rem;color:var(--navy)">What you can expect</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.65">
+              I bring a calm presence, clear communication, and an organized approach—so your ceremony feels smooth and sincere.
+              My goal is to help you feel confident and cared for from the first message to the final “I do.”
+            </p>
+
+            <div class="quote">
+              “Very professional at what I do… God is great and only God is the way of life.”<br/>
+              <span style="opacity:.75">— excerpt from officiant bio (listing)</span>
+            </div>
+
+            <div style="margin-top:1rem;display:flex;gap:.7rem;flex-wrap:wrap">
+              <a class="btn primary" href="#contact">Contact Me</a>
+              <a class="btn secondary" href="https://YOUR-BOOKING-LINK-HERE.com" target="_blank" rel="noopener">Check Availability</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Pricing & Payment</h2>
+          <p>One clear fee and simple payment options.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="tile">
+          <div class="icon">$</div>
+          <h3>Service Fee</h3>
+          <p><b style="color:var(--navy);font-size:1.15rem">$180</b> (as listed). Travel within 50 miles included unless otherwise discussed.</p>
+        </div>
+        <div class="tile">
+          <div class="icon">✓</div>
+          <h3>Payments Accepted</h3>
+          <p>Cash, Check, and PayPal.</p>
+        </div>
+      </div>
+
+      <div class="tile" style="margin-top:1rem">
+        <h3 style="margin:.2rem 0 .45rem;color:var(--navy)">What’s included</h3>
+        <p style="margin:0;color:var(--muted);line-height:1.65">
+          A straightforward planning flow, confirmation of ceremony details, and a professional, on-time officiant experience.
+          If you have a special request, share it in your message and we’ll talk through what’s possible.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Couples’ Notes</h2>
+          <p>These are placeholders you can replace with real testimonials.</p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="tile">
+          <div class="stars">★★★★★</div>
+          <p class="t-quote">“[Placeholder] Donald kept everything calm and organized. We felt taken care of.”</p>
+          <div class="t-name">— Client Name (Placeholder)</div>
+        </div>
+        <div class="tile">
+          <div class="stars">★★★★★</div>
+          <p class="t-quote">“[Placeholder] Clear communication, on time, and a meaningful ceremony.”</p>
+          <div class="t-name">— Client Name (Placeholder)</div>
+        </div>
+        <div class="tile">
+          <div class="stars">★★★★★</div>
+          <p class="t-quote">“[Placeholder] Simple process from start to finish—exactly what we wanted.”</p>
+          <div class="t-name">— Client Name (Placeholder)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>FAQ</h2>
+          <p>Quick answers for the most common questions.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <details open>
+          <summary>How do we book?</summary>
+          <p>Use the Contact form below or the availability link. Share your date, location, and what kind of service you need.</p>
+        </details>
+        <details>
+          <summary>How far do you travel?</summary>
+          <p>Up to 50 miles from Westlake, Ohio (as listed). If you’re slightly outside that range, ask anyway.</p>
+        </details>
+        <details>
+          <summary>What payments do you accept?</summary>
+          <p>Cash, Check, and PayPal.</p>
+        </details>
+        <details>
+          <summary>What should we include in our message?</summary>
+          <p>Your date, venue/city, ceremony start time, and any preferences (short and simple is fine).</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="footer-card">
+        <div>
+          <strong>Ready to get this booked?</strong><br/>
+          <span>Send your date + location and I’ll reply with next steps.</span>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <a class="btn primary" href="https://YOUR-BOOKING-LINK-HERE.com" target="_blank" rel="noopener">Check Availability</a>
+          <a class="btn ghost" href="tel:+12162379548">Call +1 (216) 237-9548</a>
+        </div>
+      </div>
+
+      <div class="tile" style="margin-top:1rem">
+        <h3 style="margin:.2rem 0 .45rem;color:var(--navy)">Contact form</h3>
+        <p style="margin:0 0 .85rem;color:var(--muted);line-height:1.6">
+          This opens your email client with the message pre-filled. Replace the recipient email in the code with your real inbox.
+        </p>
+        <a class="btn primary" href="#top" onclick="document.getElementById('name').focus();return false;">Contact Me</a>
+      </div>
+
+      <div class="fineprint">
+        <b>Note:</b> This is a demo landing page build. Replace the placeholders (images, booking link, and email)
+        before publishing.
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div>© <span id="year"></span> Donald Lee Ashley • Westlake, Ohio</div>
+      <div class="fineprint">
+        <div><b>Demo placeholders:</b> Testimonials and images are placeholders.</div>
+        <div><b>Booking link placeholder:</b> https://YOUR-BOOKING-LINK-HERE.com</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky CTA -->
+  <div class="sticky" aria-label="Sticky booking buttons">
+    <div class="container">
+      <div class="sticky-inner">
+        <a class="btn secondary" href="tel:+12162379548">Call</a>
+        <a class="btn primary" href="#contact">Contact Me</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Footer year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Lead form -> mailto (replace recipient)
+    const form = document.getElementById("leadForm");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      const name = (data.get("name") || "").toString().trim();
+      const email = (data.get("email") || "").toString().trim();
+      const date = (data.get("date") || "").toString().trim();
+      const type = (data.get("type") || "").toString().trim();
+      const message = (data.get("message") || "").toString().trim();
+
+      const subject = encodeURIComponent(`Booking request: ${type}${date ? " on " + date : ""}`);
+      const body = encodeURIComponent(
+        `Hello Donald,\n\n` +
+        `We’d like to inquire about booking you.\n\n` +
+        `Name: ${name}\n` +
+        `Email: ${email}\n` +
+        `Event date: ${date || "TBD"}\n` +
+        `Service type: ${type}\n\n` +
+        `Details:\n${message || "(none provided)"}\n\n` +
+        `Thank you!`
+      );
+
+      // Placeholder email (replace before publishing)
+      window.location.href = `mailto:YOUR_EMAIL_HERE@example.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
